@@ -1,0 +1,67 @@
+# Secret Message from the Spy 🕵️‍♂️
+
+## Overview
+
+- **Project Title:** The Secret Message from the Spy  
+- **Purpose:** Final Python assignment focused on Caesar cipher decryption and data analysis  
+- **Core Functionality:**  
+  - Accepts encrypted text input (Caesar cipher)  
+  - Performs brute-force decryption  
+  - Analyzes decrypted text using Python built-in functions  
+  - Visualizes results in a GUI (Tkinter)
+
+---
+
+## Key Features
+
+- **Encrypted Text Input:**  
+  - Enter encrypted messages directly through the application interface
+
+- **Automatic Caesar Cipher Decryption:**  
+  - Uses brute-force to attempt all possible Caesar cipher shifts  
+  - Identifies and displays the most likely decrypted message(s)
+
+- **Text Analysis:**  
+  - Utilizes Python functions:  
+    - `len`, `set`, `max`, `min`, `sum`, `any`, `all`, `zip`, `enumerate`, `map`  
+  - Provides insights on word length, character variety, and other text statistics
+
+- **File Operations:**  
+  - Save decrypted messages to a file  
+  - Option to re-encrypt messages with a custom shift value
+
+- **Visualization:**  
+  - Generates a bar chart of word lengths using Tkinter’s Canvas  
+  - Presents interactive, visual feedback within the GUI
+
+- **Graphical User Interface:**  
+  - All operations are performed via an interactive Tkinter-based GUI
+
+---
+
+## Usage Instructions
+
+1. **Python Installation:**  
+   - Ensure Python 3.x is installed on your system
+
+2. **Launching the Application:**  
+   - Open a terminal or command prompt  
+   - Execute the following command:  
+     ```bash
+     python spy_decoder.py
+     ```
+
+---
+
+## Example: Encrypted Input
+
+- **Sample Message:**  
+  - `Ymj vznhp gwtbs ktc ozruji tajw ymj qfed itl.`
+- **Cipher Details:**  
+  - Caesar cipher with a shift of 5
+
+---
+
+## Summary
+
+This project streamlines the process of decrypting, analyzing, and visualizing Caesar cipher messages. The integrated tools and GUI offer a comprehensive technical solution for handling basic classical ciphers using Python.
